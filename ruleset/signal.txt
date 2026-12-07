@@ -1,0 +1,20 @@
+# Source: https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings
+# Verified against local Signal Desktop production config (/Applications/Signal.app/Contents/Resources/app.asar)
+
+# Core Signal services (chat, storage, cdn/cdn2/cdn3, updates/updates2, contentproxy, sfu.voip, turn3.voip)
+DOMAIN-SUFFIX,signal.org
+
+# Official auxiliary domains (sticker packs, group links, call links, usernames, TLS proxies)
+DOMAIN-SUFFIX,signal.art
+DOMAIN-SUFFIX,signal.group
+DOMAIN-SUFFIX,signal.link
+DOMAIN-SUFFIX,signal.me
+DOMAIN-SUFFIX,signal.tube
+
+# Captcha challenge and official community/donation domains
+DOMAIN-SUFFIX,signalcaptchas.org
+DOMAIN-SUFFIX,signaldonations.org
+DOMAIN-SUFFIX,signalusers.org
+
+# Legacy Open Whisper Systems domain
+DOMAIN-SUFFIX,whispersystems.org
