@@ -1,3 +1,21 @@
+# Source: https://core.telegram.org/resources/cidr.txt (IPv4/IPv6 CIDR) + official Telegram domains
+
+# Official Telegram domains
+DOMAIN-SUFFIX,t.me
+DOMAIN-SUFFIX,tx.me
+DOMAIN-SUFFIX,telegram.org
+DOMAIN-SUFFIX,telegram.me
+DOMAIN-SUFFIX,telegram.dog
+DOMAIN-SUFFIX,telegram.space
+DOMAIN-SUFFIX,telesco.pe
+DOMAIN-SUFFIX,cdn-telegram.org
+DOMAIN-SUFFIX,telegram-cdn.org
+DOMAIN-SUFFIX,tdesktop.com
+DOMAIN-SUFFIX,telegra.ph
+DOMAIN-SUFFIX,telegramdownload.com
+DOMAIN-SUFFIX,tg.dev
+
+# Official Telegram IPv4/IPv6 CIDR
 IP-CIDR,91.105.192.0/23
 IP-CIDR,91.108.4.0/22
 IP-CIDR,91.108.8.0/21

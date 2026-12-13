@@ -1,0 +1,20 @@
+# Source: Apple Support HT203609 (Use Apple products on enterprise networks - APNs)
+
+# APNs domain (covers TCP 5223 and 443 fallback)
+DOMAIN-SUFFIX,push.apple.com
+
+# Fallback for all Apple 17.0.0.0/8 on TCP 5223 (guards against Apple IP rotation)
+AND,((DEST-PORT,5223),(IP-CIDR,17.0.0.0/8,no-resolve))
+
+# Official Apple APNs IPv4 ranges (covers 443 fallback and direct IP connections)
+IP-CIDR,17.249.0.0/16
+IP-CIDR,17.252.0.0/16
+IP-CIDR,17.57.144.0/22
+IP-CIDR,17.188.128.0/18
+IP-CIDR,17.188.20.0/23
+
+# Official Apple APNs IPv6 ranges
+IP-CIDR6,2620:149:a44::/48
+IP-CIDR6,2403:300:a42::/48
+IP-CIDR6,2403:300:a51::/48
+IP-CIDR6,2a01:b740:a42::/48
