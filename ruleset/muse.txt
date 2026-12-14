@@ -1,9 +1,13 @@
-# Source: Content-Security-Policy header of https://muse.ai (checked 2026-11-05)
+# Source: Content-Security-Policy header of https://muse.ai (checked 2026-11-05, re-checked 2026-12-14)
 # No official network-configuration doc found for Meta Muse; this list follows that CSP
 # Muse web app, Meta AI backend (gateway / edge-chat / shortwave websockets), Meta login, Meta CDN
 # Stripe and Sentry hosts in the CSP are already matched by claude.txt / chatgpt.txt
+# Google favicon / font, YouTube and KakaoPay hosts in the CSP are left to other rule sets
+# museai.com is not in the CSP, but Chrome connected to it on 2026-12-14 through another proxy;
+# muse.ai responses carry x-fb-ip-type: production.museai.com:proxygen_default_allow
 
 DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,ecto1usercontent.com
@@ -13,8 +17,11 @@ DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fbthirdpartypixel.com
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,cdn.whatsapp.net
 DOMAIN-SUFFIX,oculuscdn.com
 DOMAIN-SUFFIX,metaaivm.com
+# CSP frame-src host of unknown purpose; exact host only, not all of cloudfront.net
+DOMAIN,d2wd4rtwmj1kpu.cloudfront.net
